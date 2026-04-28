@@ -1,0 +1,3 @@
+PS C:\Users\Madaraboina Gayathri\OneDrive\Desktop\OS COURSE\LAB> gcc ex-2.c -o ex-2
+PS C:\Users\Madaraboina Gayathri\OneDrive\Desktop\OS COURSE\LAB> .\ex-2
+Error opening source file
